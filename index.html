@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites Restaurant</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+
+    <!-- ✔ NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Delicious Bites</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ✔ HERO SECTION -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1 class="display-3 fw-bold">Taste the Best Dishes!</h1>
+            <a href="#menu" class="btn btn-warning btn-lg mt-3">Explore Menu</a>
+        </div>
+    </div>
+
+    <!-- ✔ MENU SECTION -->
+    <section id="menu" class="container py-5">
+        <h2 class="text-center mb-4">Our Menu</h2>
+
+        <div class="row g-4">
+            <!-- Item 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Grilled Steak</h5>
+                        <p class="card-text">A delicious, juicy grilled steak cooked to perfection.</p>
+                        <p class="fw-bold">dt 18.99</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Fresh Salad</h5>
+                        <p class="card-text">A refreshing mix of greens, tomatoes, and olives.</p>
+                        <p class="fw-bold">dt 9.50</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+                    <div class="card-body">
+                        <h5 class="card-title">Italian Pizza</h5>
+                        <p class="card-text">Authentic stone-baked pizza with fresh ingredients.</p>
+                        <p class="fw-bold">dt 14.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✔ ABOUT US -->
+    <section id="about" class="container py-5">
+        <h2 class="text-center mb-4">About Us</h2>
+
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba" class="img-fluid rounded">
+            </div>
+            <div class="col-md-6">
+                <p>
+                    Welcome to Delicious Bites! We serve quality food prepared with fresh, local ingredients. 
+                    Our chefs are passionate about delivering the best dining experience.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✔ CONTACT FORM -->
+    <section id="contact" class="container py-5">
+        <h2 class="text-center mb-4">Contact Us</h2>
+
+        <form class="row g-3 col-md-8 mx-auto">
+            <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+            <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Your Email">
+            </div>
+            <div class="col-12">
+                <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+            </div>
+            <div class="col-12 text-center">
+                <button class="btn btn-dark px-4" type="submit">Send</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- ✔ FOOTER -->
+    <footer class="text-center">
+        <p>© 2025 Delicious Bites</p>
+        <div>
+            <i class="#bi bi-facebook mx-2"></i>
+            <i class="bi bi-instagram mx-2"></i>
+           
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,28 @@
+  .hero {
+            background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center/cover;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px 0;
+        }
